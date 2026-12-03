@@ -11,9 +11,7 @@ function App() {
     <>
       <section id="center">
         <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+          <img src="https://preview.redd.it/por-onde-anda-o-zy-v0-slqv8ky7r7ce1.jpeg?auto=webp&s=9d14e2e58cbdd37f12bacf21c3bc97d2e864c58a"/>
         </div>
         <div>
           <h1>Get started</h1>
